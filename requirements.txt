@@ -1,0 +1,4 @@
+edge-tts
+ffmpeg-python
+pysrt
+pydub

@@ -1,0 +1,11 @@
+**/__pycache__
+**/codebase-txt
+**/credentials.*
+Duplicate
+/venv/
+.codeignore
+copy-codebase-and-change-extension.ps1
+
+input*.*
+output_dubbed*.*
+subtitles*.srt
